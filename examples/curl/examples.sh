@@ -8,7 +8,7 @@
 # export ARGUS_API_KEY="argus_your_api_key_here"
 
 # Base URL
-BASE_URL="https://argus-api-gpcu.onrender.com/api/v1/geo"
+BASE_URL="https://api.argus.foundation/api/v1/geo"
 
 
 # ============================================================================
@@ -28,7 +28,7 @@ curl -H "Authorization: Bearer $ARGUS_API_KEY" \
 
 # Example with a real wallet:
 # curl -H "Authorization: Bearer argus_abc123..." \
-#   "https://argus-api-gpcu.onrender.com/api/v1/geo/status/7xKXabc123..."
+#   "https://api.argus.foundation/api/v1/geo/status/7xKXabc123..."
 
 
 # ============================================================================

@@ -34,7 +34,7 @@ class ArgusGeoAPI:
             raise ValueError('API key is required. Contact development@argus.foundation to get one.')
         
         self.api_key = api_key
-        self.base_url = base_url or 'https://argus-api-gpcu.onrender.com/api/v1/geo'
+        self.base_url = base_url or 'https://api.argus.foundation/api/v1/geo'
         self.session = requests.Session()
         self.session.headers.update({
             'Authorization': f'Bearer {api_key}',

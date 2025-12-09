@@ -58,7 +58,7 @@ The ARGUS Geo API requires authentication via API key. Access is granted on a ca
 ## Base URL
 
 ```
-https://argus-api-gpcu.onrender.com/api/v1/geo
+https://api.argus.foundation/api/v1/geo
 ```
 
 ---
@@ -75,7 +75,7 @@ Authorization: Bearer YOUR_API_KEY
 
 ```bash
 curl -H "Authorization: Bearer argus_your_api_key_here" \
-  "https://argus-api-gpcu.onrender.com/api/v1/geo/status/YOUR_WALLET_ADDRESS"
+  "https://api.argus.foundation/api/v1/geo/status/YOUR_WALLET_ADDRESS"
 ```
 
 ### Authentication Errors
@@ -241,7 +241,7 @@ POST /api/v1/geo/request-approval
 
 ```javascript
 const ARGUS_API_KEY = 'argus_your_api_key_here';
-const BASE_URL = 'https://argus-api-gpcu.onrender.com/api/v1/geo';
+const BASE_URL = 'https://api.argus.foundation/api/v1/geo';
 
 // Check if wallet has geo-protection
 async function checkWalletStatus(walletAddress) {
@@ -282,7 +282,7 @@ if (status.protected) {
 import requests
 
 ARGUS_API_KEY = 'argus_your_api_key_here'
-BASE_URL = 'https://argus-api-gpcu.onrender.com/api/v1/geo'
+BASE_URL = 'https://api.argus.foundation/api/v1/geo'
 
 headers = {
     'Authorization': f'Bearer {ARGUS_API_KEY}',
@@ -324,21 +324,21 @@ if status['protected']:
 ```bash
 # Check wallet status
 curl -H "Authorization: Bearer argus_your_api_key_here" \
-  "https://argus-api-gpcu.onrender.com/api/v1/geo/status/7xKXabc123"
+  "https://api.argus.foundation/api/v1/geo/status/7xKXabc123"
 
 # Verify location
 curl -X POST \
   -H "Authorization: Bearer argus_your_api_key_here" \
   -H "Content-Type: application/json" \
   -d '{"walletAddress":"7xKXabc123","latitude":40.7128,"longitude":-74.0060}' \
-  "https://argus-api-gpcu.onrender.com/api/v1/geo/verify"
+  "https://api.argus.foundation/api/v1/geo/verify"
 
 # Request approval
 curl -X POST \
   -H "Authorization: Bearer argus_your_api_key_here" \
   -H "Content-Type: application/json" \
   -d '{"walletAddress":"7xKXabc123","latitude":40.7128,"longitude":-74.0060}' \
-  "https://argus-api-gpcu.onrender.com/api/v1/geo/request-approval"
+  "https://api.argus.foundation/api/v1/geo/request-approval"
 ```
 
 ---

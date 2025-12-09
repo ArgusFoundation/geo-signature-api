@@ -21,7 +21,7 @@ class ArgusGeoAPI {
         }
         
         this.apiKey = apiKey;
-        this.baseUrl = options.baseUrl || 'https://argus-api-gpcu.onrender.com/api/v1/geo';
+        this.baseUrl = options.baseUrl || 'https://api.argus.foundation/api/v1/geo';
         this.timeout = options.timeout || 30000;
     }
 
