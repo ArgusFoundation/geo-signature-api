@@ -1,0 +1,26 @@
+{
+  "name": "@argus-foundation/geo-signature-api",
+  "version": "1.0.1",
+  "description": "ARGUS Geo-Location Signature API - Geographic security verification for Solana wallets",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ArgusFoundation/geo-signature-api"
+  },
+  "keywords": [
+    "argus",
+    "solana",
+    "geo-location",
+    "security",
+    "wallet",
+    "verification",
+    "multisig",
+    "blockchain"
+  ],
+  "author": "ARGUS Foundation",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ArgusFoundation/geo-signature-api/issues"
+  },
+  "homepage": "https://argus.foundation"
+}
